@@ -17,13 +17,13 @@ A simple **FastAPI** project that demonstrates CRUD operations for `Users` and t
 ## 📂 Project Structure
 
 fast-api/
-├── main.py            # FastAPI app & endpoints
-├── crud.py            # Database operations (CRUD logic)
-├── models.py          # SQLAlchemy models (User & Order)
-├── schemas.py         # Pydantic schemas for validation
-├── database.py        # Database connection setup
-├── requirements.txt   # Project dependencies
-└── README.md          # Project documentation
+-main.py            # FastAPI app & endpoints
+-crud.py            # Database operations (CRUD logic)
+-models.py          # SQLAlchemy models (User & Order)
+-schemas.py         # Pydantic schemas for validation
+-database.py        # Database connection setup
+-requirements.txt   # Project dependencies
+-README.md          # Project documentation
 
 
 
