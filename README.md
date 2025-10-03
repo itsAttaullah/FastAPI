@@ -48,7 +48,7 @@ fast-api/
 5.  **Run the server**
      uvicorn main:app --reload
 📌 API Endpoints
-   | Method | Endpoint            | Description         |
+|Method | Endpoint            | Description         |
 | ------ | ------------------- | ------------------- |
 | POST   | `/user/create`      | Create a new user   |
 | GET    | `/users/{user_id}`  | Get user by ID      |
